@@ -65,4 +65,6 @@ py watermark.py examples/input.png preview-zh.png --text "示例点位 A" --text
 
 ## License / 许可证
 
-A separate open-source license has not yet been selected. Please do not assume permission for redistribution or relicensing until the maintainer publishes the license terms.
+This standalone public watermark utility is licensed under the [MIT License](LICENSE).
+
+本公开仓库中的独立水印工具采用 MIT 许可证，不包含或授权黔山现场私有业务源码、客户数据或其他未公开资产。

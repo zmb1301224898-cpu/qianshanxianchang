@@ -3,6 +3,7 @@
 ## 2026-12-29 — Repository organization
 - Expanded the previously published ZIP into inspectable source files, dependencies, tests and synthetic examples.
 - Added bilingual usage documentation, scope and limitations.
+- Adopted the MIT License for the standalone public utility.
 - Ran the existing regression suite locally: 3 tests passed with Pillow 13.0.0.
 - No new product features or public adoption claims.
 
